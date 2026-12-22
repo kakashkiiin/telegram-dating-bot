@@ -1,0 +1,14 @@
+# Secrets
+.env
+*.token
+
+# Local database and logs
+*.db
+*.db-journal
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
